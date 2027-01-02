@@ -46,6 +46,53 @@ Next Ill be moving the the IMU Unit responsible for the motion.. The one I found
 
 <img width="332" height="347" alt="image" src="https://github.com/user-attachments/assets/dda0f0dc-d0e2-4f73-95ac-0b8b6825811e" />
 
+Now for the barometers which are responsible for altitude calculation I ma seeing some like BMP310 and 580 vesions 
+
+<img width="515" height="366" alt="image" src="https://github.com/user-attachments/assets/fe66816d-9857-42e8-8ff9-154c694098ba" />
+
+So the Barometer I am gonna be using is going to be: 
+BMP388
+
+<img width="386" height="311" alt="image" src="https://github.com/user-attachments/assets/72e4e3d7-6c18-4c92-bc69-fc8e0a02967b" />
+
+I gotta start reading the datasheet gng..
+so this is the block diagram I found on datasheet and I gotta create the schmatic in accordance to the pinout
+
+<img width="572" height="386" alt="image" src="https://github.com/user-attachments/assets/0e658e1d-1efa-4d39-aa5c-1dbb0dd47195" />
+
+<img width="476" height="245" alt="image" src="https://github.com/user-attachments/assets/0ca2352c-4bab-411e-907d-688639dc1887" />
+
+Ayo why ts microSD is expensive af -_-
+
+<img width="954" height="434" alt="image" src="https://github.com/user-attachments/assets/db9103a8-2a9e-4721-8391-7006189f685e" />
+
+Now its turn for the voltage regulaors cuz My MCU is literally gonna die if I feed it voltage directly form battery or from usb-c and SO for 
+the IC charger I am gonna use 
+BQ25750
+
+<img width="545" height="356" alt="image" src="https://github.com/user-attachments/assets/693e3313-2c22-47b8-a2cf-49dec2fb1476" />
+
+For the clean 5V regulator I ma gonna be using: 
+TPSM365R6
+
+<img width="584" height="331" alt="image" src="https://github.com/user-attachments/assets/aeb6b9b8-a9cf-4c3c-aeaa-049e040c5151" />
+
+So this is the schematic diagram of this component and I am gonna use to when Ill be making the schematic of this...
+
+<img width="443" height="209" alt="image" src="https://github.com/user-attachments/assets/f455aa22-0348-4f9f-93f4-e51f48b24552" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
