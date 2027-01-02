@@ -81,6 +81,32 @@ So this is the schematic diagram of this component and I am gonna use to when Il
 
 <img width="443" height="209" alt="image" src="https://github.com/user-attachments/assets/f455aa22-0348-4f9f-93f4-e51f48b24552" />
 
+I also decided to use a magnetometer for my flight controller and the best One I could find online was: 
+PNI RM3100
+
+<img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/1c9eb6ed-4119-4f01-89a2-134deb151d9a" />
+
+I also found the user manual for this magnetometer and I checked the Applications and Implementations sec and I found the ref diagram: 
+
+<img width="426" height="380" alt="image" src="https://github.com/user-attachments/assets/fb0e5a7e-4a7e-40ca-a8ba-c459fa9e9493" />
+
+I am also gonna be using a diagnostic display and its gnna be a oled 0.96 inch
+SSD1306 I2C module
+
+<img width="233" height="228" alt="image" src="https://github.com/user-attachments/assets/531f7e3e-d013-49fa-8ee7-6b0b836f7f71" />
+
+And Ill also be using An OSD (On screen display) for this project and ill be using: 
+AT7456E
+
+<img width="231" height="241" alt="image" src="https://github.com/user-attachments/assets/1aeccef2-d4d2-452f-9c43-a492be137e52" />
+
+and I also found the datasheet and ill be using this while building the schematic: 
+
+<img width="484" height="239" alt="image" src="https://github.com/user-attachments/assets/ab559c8e-262e-42a0-b76b-2471f472b7c1" />
+
+<img width="470" height="236" alt="image" src="https://github.com/user-attachments/assets/9fc7546a-3317-428b-8cf7-141ed984189c" />
+
+
 
 
 
